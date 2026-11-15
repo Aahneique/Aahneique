@@ -29,5 +29,5 @@ Discord: ............... @aahneique
 
 - GitHub Stats
 Repos: ................. 10 (Contributed: 0) | Stars: 6
-Commits: ............... 40 | Followers: 3
+Commits: ............... 40 | Followers: 2
 Lines of Code: ......... 120,450
