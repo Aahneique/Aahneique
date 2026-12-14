@@ -28,6 +28,6 @@ LinkedIn: .............. linkedin.com/in/aahneique-aayushman-4531601a7
 Discord: ............... @aahneique
 
 - GitHub Stats
-Repos: ................. 10 (Contributed: 0) | Stars: 6
-Commits: ............... 40 | Followers: 2
+Repos: ................. 11 (Contributed: 0) | Stars: 6
+Commits: ............... 41 | Followers: 2
 Lines of Code: ......... 120,450
